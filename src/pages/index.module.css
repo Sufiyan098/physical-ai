@@ -1,0 +1,152 @@
+/* Machiavellian + futuristic book front cover styles */
+:root{
+  --parchment:#f6efe0;
+  --foil:#d4af37;
+  --accent:#00d1c1;
+  --paper-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+.coverHero{
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, rgba(243,236,223,1) 0%, rgba(233,224,209,1) 50%, rgba(235,239,245,1) 100%);
+  padding: 2rem;
+  color: #111;
+}
+
+.coverContainer{
+  width: min(1200px, 92%);
+  display:flex;
+  gap:2rem;
+  align-items:center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,245,239,0.96));
+  border-radius: 10px;
+  box-shadow: var(--paper-shadow);
+  padding: 2rem;
+  border-top: 6px solid rgba(212,175,55,0.12);
+}
+
+.coverImageWrap{
+  flex: 0 0 360px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+.coverImage{
+  width: 320px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25); 
+  background: linear-gradient(180deg, rgba(240,230,210,0.8), rgba(230,215,190,0.8));
+  padding: 10px;
+}
+.goldFoil{
+  position:absolute;
+  right: 18px;
+  bottom: 28px;
+  font-family: 'EB Garamond', serif;
+  font-size: 18px;
+  color: var(--foil);
+  text-shadow: 0 1px 0 rgba(255,255,255,0.4), 0 2px 6px rgba(0,0,0,0.4);
+  letter-spacing: 1.2px;
+}
+
+.coverContent{
+  flex: 1 1 60%;
+  display:flex;
+  flex-direction:column;
+  gap: 1rem;
+}
+.titleWrap{
+  padding: 0.25rem 0.5rem;
+}
+.title{
+  font-family: 'EB Garamond', serif;
+  font-size: 3.2rem;
+  margin: 0;
+  color: #0a0a0a;
+  letter-spacing:0.6px;
+  text-shadow: 0 4px 18px rgba(0,0,0,0.12);
+  background: linear-gradient(90deg, rgba(196,158,65,1), rgba(254,241,186,1) 55%, rgba(196,158,65,1));
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: 200% 100%;
+  animation: foilShimmer 6s linear infinite;
+}
+.subTitle{
+  font-family: 'Merriweather', serif;
+  margin: 0.25rem 0 0.75rem 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+.byline{
+  color: #6a5a47;
+  font-family: 'Merriweather', serif;
+  font-size: 0.95rem;
+  margin-bottom: 0.6rem;
+}
+.maxim{
+  margin: 0.6rem 0 0.2rem 0;
+  font-family: 'Reenie Beanie', cursive;
+  font-style: italic;
+  color: #8b5d2c;
+  font-size: 1.05rem;
+}
+.blurb{
+  color: #222;
+  line-height: 1.6;
+  font-size: 1.05rem;
+  margin-top: 0.5rem;
+}
+
+.actionRow{
+  margin-top: 1.25rem;
+  display:flex;
+  gap: 0.8rem;
+  align-items:center;
+}
+.primaryButton{
+  padding: 0.8rem 1.25rem;
+  font-size: 1rem;
+  border-radius: 999px;
+}
+.primaryButton:hover{ transform: translateY(-3px); box-shadow: 0 6px 24px rgba(0,0,0,0.28); }
+
+@keyframes foilShimmer{ 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+.secondaryButton{
+  padding: 0.6rem 1rem;
+}
+.smallRow{
+  margin-top: 1.2rem;
+  display:flex;
+  gap: 1rem;
+  align-items:center;
+}
+.coverNotes{
+  color: #7b6c57;
+  font-size: 0.9rem;
+}
+
+.filigreeLeft, .filigreeRight{
+  width: 120px;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position: center center;
+  opacity: 0.9;
+}
+.filigreeLeft{
+  background-image: url('/img/filigree-left.svg');
+}
+.filigreeRight{
+  background-image: url('/img/filigree-right.svg');
+}
+
+@media (max-width: 900px){
+  .coverContainer{flex-direction:column; padding:1rem}
+  .coverImageWrap{flex: 0 0 260px}
+  .title{font-size: 2.4rem}
+  .filigreeLeft,.filigreeRight{display:none}
+}

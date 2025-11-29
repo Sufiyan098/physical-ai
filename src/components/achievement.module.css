@@ -1,0 +1,6 @@
+.achievement{ display:flex; align-items:center; gap:12px; padding:8px; border-radius:6px; border:1px solid rgba(0,0,0,0.04); background: rgba(255,255,255,0.96); cursor:pointer; }
+.achievement:hover{ box-shadow:0 10px 30px rgba(0,0,0,0.05); }
+.achievement .icon{ font-size:28px; }
+.title{ font-weight:700; font-family:'Merriweather', serif; }
+.desc{ color:#6b6b6b; font-size:0.9rem; }
+.unlocked{ border-color: var(--book-accent); box-shadow: 0 6px 24px rgba(0,209,193,0.06); }

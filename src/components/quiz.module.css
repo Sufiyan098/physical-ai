@@ -1,0 +1,20 @@
+.quiz{
+  border: 1px dashed rgba(0,0,0,0.06);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.98);
+}
+.title{ font-family: 'Merriweather', serif; font-weight:700; margin-bottom:4px;}
+.help{ color: #6b6b6b; margin-bottom:8px;}
+.question{ margin: 8px 0; }
+.prompt{ margin-bottom: 8px; font-weight:600; }
+.choices{ display:flex; flex-wrap:wrap; gap:8px; }
+.choice{ padding:8px 12px; border-radius:6px; background: #f7f7f7; border: 1px solid rgba(0,0,0,0.06); cursor:pointer; }
+.choice:hover{ box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.selected{ border-color: var(--book-accent); box-shadow: 0 6px 18px rgba(0,209,193,0.06); }
+.correct{ background: rgba(0,209,193,0.08); border-color: rgba(0,209,193,0.18); }
+.feedback{ margin-top:6px; color:#444; font-style:italic; }
+.actions{ display:flex; align-items:center; gap:12px; margin-top:6px; }
+.submit{ background: var(--book-accent); color:white; padding:8px 12px; border-radius:6px; border:none; cursor:pointer; }
+.score{ font-weight:700; margin-left:8px; }

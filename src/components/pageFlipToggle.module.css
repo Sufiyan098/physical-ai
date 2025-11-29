@@ -1,0 +1,4 @@
+.toggleWrap{position: fixed; right: 18px; bottom: 28px; z-index: 9999; display:flex; flex-direction:column; gap:8px}
+.flipBtn{background: rgba(10,15,20,0.92); color: white; border: 2px solid rgba(255,255,255,0.06); padding: 10px 14px; border-radius: 8px; font-family: 'Inter', sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,0.25); cursor: pointer; transition: transform .12s ease, background .12s ease;}
+.flipBtn:hover{transform: translateY(-2px); background: rgba(14,20,25,0.98);}
+.btnActive{ border-color: var(--book-accent); box-shadow: 0 6px 18px rgba(0,209,193,0.06); }

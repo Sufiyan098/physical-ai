@@ -1,0 +1,1 @@
+This is a placeholder for /static/models/robot.glb. Replace with a GLB model file for the interactive 3D viewer.

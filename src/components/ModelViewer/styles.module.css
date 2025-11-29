@@ -1,0 +1,3 @@
+.container{width:100%; display:flex; justify-content:center; align-items:center}
+model-viewer{width:100%; border-radius: 8px; box-shadow: 0 12px 28px rgba(0,0,0,0.18); border: 1px solid rgba(0,0,0,0.06)}
+model-viewer.robot-viewer{height: 420px}

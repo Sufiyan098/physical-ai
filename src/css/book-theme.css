@@ -1,0 +1,209 @@
+/* Book theme (old parchment + futuristic accent) */
+:root{
+  --book-accent: #00d1d1; /* teal-cyan */
+  --ink-color: #1e1e1e;
+  --paper: #f8f0e6;
+}
+
+:root[data-theme='dark']{
+  --paper: #0c0c0c;
+}
+
+body{
+  background: var(--paper);
+  color: var(--ink-color);
+  font-family: 'EB Garamond', serif;
+  line-height: 1.75;
+}
+
+/* Headings - use serif for a classic book look but NO handwritten font */
+h1, h2, h3{
+  font-family: 'Merriweather', 'EB Garamond', serif;
+  color: #2b2b2b;
+  font-style: normal;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+/* Drop caps for chapter starts */
+.docItemWrapper > .markdown p:first-of-type::first-letter{
+  float:left;
+  font-size: 3.4rem;
+  line-height:1;
+  margin-right:0.35rem;
+  font-weight:700;
+  color: var(--ink-color);
+}
+
+/* Maxim/aside */
+aside.maxim{ 
+  font-family: 'Reenie Beanie', cursive; 
+  font-style: italic; 
+  font-size: 1.1rem;
+  border-left:4px solid rgba(0,209,193,0.2); 
+  padding: 10px 14px; 
+  margin: 18px 0; 
+  color: #2b2b2b; 
+  background: linear-gradient(90deg, rgba(0,209,193,0.02), rgba(255,255,255,0.02));
+  box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+  border-radius: 6px;
+}
+
+/* Code block - futuristic border accent */
+pre[class*='language-']{
+  border-left: 4px solid var(--book-accent);
+  background: rgba(0,0,0,0.03);
+  padding: 1rem;
+}
+
+/* Figure styling */
+figure.book-figure{
+  text-align:center;
+  margin: 1rem 0;
+}
+
+/* Hero Banner */
+.hero{
+  background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('/img/book-cover-front.svg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 3rem 1rem;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.35);
+  margin-bottom: 2rem;
+}
+
+/* Paper-like central page */
+.docMainContainer .markdown {
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,245,238,0.98));
+  padding: 3rem 2.25rem;
+  border-radius: 10px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+  border: 1px solid #e6dccb;
+  max-width: 980px;
+  margin: 1.5rem auto 2rem auto;
+}
+
+/* Two-page spread */
+.docMainContainer.two-page .markdown{
+  max-width: 1400px;
+  column-count: 2;
+  column-gap: 3rem;
+  padding: 2.5rem 3rem;
+}
+
+/* Flip book effect when toggled */
+.docMainContainer{
+  perspective: 2000px;
+}
+.docMainContainer.flip .markdown{
+  transform-origin: left center;
+  transform: rotateY(18deg) translateX(12px);
+  transition: transform 0.9s cubic-bezier(.2,.7,.2,1);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+}
+.docMainContainer.flip-right .markdown{ /* alternative flip to right */
+  transform-origin: right center;
+  transform: rotateY(-18deg) translateX(-12px);
+  transition: transform 0.9s cubic-bezier(.2,.7,.2,1);
+}
+.docMainContainer .markdown{backface-visibility: hidden;}
+
+/* Slightly tighter paragraph text to mimic old books */
+.docMainContainer .markdown p{ 
+  font-size: 1.05rem; 
+  letter-spacing: 0.2px;
+}
+
+/* chapter number */
+.chapter-number{
+  font-family: 'Merriweather', 'EB Garamond', serif;
+  color: var(--book-accent);
+  font-size: 48px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  display: inline-block;
+  border-left: 3px solid rgba(0,0,0,0.06);
+  padding-left: 12px;
+  margin-bottom: 0.5rem;
+}
+
+/* Links - neon accent */
+a{ color: var(--ink-color); text-decoration: underline; text-decoration-color: rgba(0,200,200,0.12); transition: color .18s ease, text-shadow .14s ease;}
+a:hover{ color: #00d1c1; text-shadow: 0 4px 16px rgba(0,209,193,0.25);}
+
+/* futuristic thin metallic border for sections */
+.futuristic-line{ border-top: 2px solid rgba(0,209,193,0.06); padding-top: 8px; margin-top: 18px;}
+
+/* small header + footer for book feel */
+.book-header{display:flex; justify-content:space-between; align-items:center; padding:12px 1rem; border-bottom:1px solid rgba(0,0,0,0.04); background: linear-gradient(rgba(255,255,255,0.015), rgba(0,0,0,0.02));}
+.book-header .title{font-family: 'Merriweather', serif; font-size:20px;}
+.book-footer{display:flex; justify-content:space-between; align-items:center; padding:10px 1rem; border-top:1px solid rgba(0,0,0,0.04); background: linear-gradient(rgba(0,0,0,0.02), rgba(255,255,255,0.01)); font-size:14px;}
+
+/* Stylized book header for cover/preface pages */
+.book-cover {
+  text-align: center;
+  padding: 6rem 1rem;
+}
+.book-cover h1{
+  font-family: 'Reenie Beanie', cursive;
+  font-size: 64px;
+  letter-spacing: 3px;
+  font-style: italic;
+  margin-bottom: 0.35rem;
+}
+.book-cover h2{
+  font-family: 'EB Garamond', serif;
+  font-size: 22px;
+  color: #6b5b46;
+}
+.book-cover .byline{
+  margin-top: 1.5rem;
+  font-family: 'EB Garamond', serif;
+  font-size: 18px;
+  color: #3b3b3b;
+}
+
+/* Add background image for the book cover */
+.book-cover{
+  background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('/img/book-cover-front.svg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 80vh; /* keep hero area tall so the full cover shows */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Mobile adjustments for book cover hero so it remains visually good */
+@media only screen and (max-width: 640px) {
+  .book-cover {
+    background-size: cover;
+    min-height: 56vh;
+    padding: 3rem 1rem;
+    background-position: center top;
+  }
+}
+
+
+/* Responsive model-viewer container */
+model-viewer{
+  max-width: 100%;
+  border: 2px solid rgba(0,0,0,0.06);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-radius: 8px;
+}
+
+/* Specific sizing for the viewer when using .robot-viewer class */
+model-viewer.robot-viewer{
+  width: 100%;
+  height: 400px;
+}
+
+/* Maxim area in the margin could be implemented as a float */
+.maxim-margin{
+  float:right;
+  width: 220px;
+  margin-left: 12px;
+  font-family: 'Reenie Beanie', cursive;
+}

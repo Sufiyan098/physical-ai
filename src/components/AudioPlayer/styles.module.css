@@ -1,0 +1,26 @@
+.audioPlayer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0.5rem 0;
+}
+.controls {
+  display:flex;
+  gap:8px;
+}
+.btn {
+  background: var(--ifm-color-primary);
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover{opacity:0.95}
+.download {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid var(--ifm-color-primary);
+}
