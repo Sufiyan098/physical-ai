@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2400" width="1600" height="2400">
+  <defs>
+    <linearGradient id="backgrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0a0d12"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
+    </linearGradient>
+    <linearGradient id="backgold" x1="0" x2="1">
+      <stop offset="0%" stop-color="#b8923c"/>
+      <stop offset="100%" stop-color="#c3872f"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#backgrad)"/>
+  <rect x="80" y="80" width="1440" height="2240" rx="18" ry="18" fill="none" stroke="url(#backgold)" stroke-width="4"/>
+  <g transform="translate(160,400)">
+    <text font-family="EB Garamond, serif" font-size="38" fill="#c7b79a">About this book</text>
+    <text x="0" y="80" font-family="Inter, sans-serif" font-size="20" fill="#ddd">This book explores the theory and practice of Physical AI and Humanoid Robotics.</text>
+
+    <text x="0" y="130" font-family="Inter, sans-serif" font-size="18" fill="#ddd">It is designed as a course and capstone guide, bridging simulation, perception, and deployment.</text>
+
+    <!-- small circuit motif bottom right -->
+    <g transform="translate(1150,1800)" opacity="0.75" fill="none" stroke="#00d1c1" stroke-width="1.6">
+      <path d="M0 0 h120 v20" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="6" fill="#00d1c1"/>
+      <circle cx="120" cy="20" r="6" fill="#00d1c1"/>
+    </g>
+  </g>
+</svg>

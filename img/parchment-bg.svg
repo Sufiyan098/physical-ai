@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'>
+  <rect width='100%' height='100%' fill='#f8efe2'/>
+  <defs>
+    <filter id='grain' x='0' y='0'>
+      <feTurbulence baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/>
+      <feColorMatrix type='saturate' values='0'/>
+      <feBlend mode='multiply'/>
+      <feGaussianBlur stdDeviation='0.3' result='blur'/>
+    </filter>
+  </defs>
+  <rect width='100%' height='100%' fill='rgba(0,0,0,0.02)' filter='url(#grain)'/>
+</svg>

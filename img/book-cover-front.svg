@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2400" width="1600" height="2400">
+  <defs>
+    <!-- Leather base color gradient and noise -->
+    <linearGradient id="leatherGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#10131a"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="overlay"/>
+    </filter>
+    <filter id="emboss">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feSpecularLighting in="b" surfaceScale="1" specularConstant="0.4" specularExponent="15" lighting-color="#fff"><fePointLight x="-2000" y="-1000" z="2000"/></feSpecularLighting>
+    </filter>
+    <linearGradient id="goldGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#b8923c"/>
+      <stop offset="50%" stop-color="#f2e1a6"/>
+      <stop offset="100%" stop-color="#c3872f"/>
+    </linearGradient>
+    <linearGradient id="metalLine" x1="0" x2="1">
+      <stop offset="0%" stop-color="#46d5f2" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00d1c1" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .title { font-family: 'EB Garamond', serif; font-size: 110px; font-weight:700; fill: url(#goldGrad); stroke: rgba(0,0,0,0.16); stroke-width: 1; }
+      .subtitle { font-family: 'Inter', sans-serif; font-size: 28px; fill: rgba(255,255,255,0.85); }
+      .author { font-family: 'EB Garamond', serif; font-size: 32px; fill: rgba(255,255,255,0.75); }
+    </style>
+  </defs>
+
+  <!-- Leather background -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#leatherGrad)" />
+  <rect x="0" y="0" width="100%" height="100%" opacity="0.12" fill="#0f0a08" />
+  <rect x="0" y="0" width="100%" height="100%" fill="transparent" filter="url(#grain)" />
+
+  <!-- Ornate gold frame -->
+  <g transform="translate(80,80)">
+    <rect x="40" y="40" width="1440" height="2240" rx="18" ry="18" fill="none" stroke="url(#goldGrad)" stroke-width="6" opacity="0.98"/>
+    <g fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.85">
+      <!-- Filigree corner patterns -->
+      <path d="M70 70 q40 30 80 0" stroke-linecap="round"/>
+      <path d="M1510 70 q-40 30 -80 0" stroke-linecap="round" transform="translate(0,0)"/>
+      <path d="M70 2230 q40 -30 80 0" stroke-linecap="round"/>
+      <path d="M1510 2230 q-40 -30 -80 0" stroke-linecap="round"/>
+    </g>
+
+    <!-- Subtle mask and leather crease for authenticity -->
+    <rect x="80" y="120" width="1380" height="2080" rx="12" ry="12" fill="#00000000" stroke="rgba(0,0,0,0.06)"/>
+
+    <!-- Futuristic circuit filigree: thin neon lines etched gently -->
+    <g stroke="url(#metalLine)" stroke-width="2" fill="none" opacity="0.6" transform="translate(80,80)">
+      <!-- simple circuit border lines -->
+      <path d="M150 200 h1200 v20" stroke-linecap="round"/>
+      <path d="M150 210 h20 v100 h-20" stroke-linecap="round"/>
+      <path d="M1350 210 h20 v100 h-20" stroke-linecap="round"/>
+      <!-- center corner traces -->
+      <path d="M400 1900 h800" stroke-linecap="round"/>
+      <path d="M400 1900 v-40 h-40" stroke-linecap="round"/>
+      <path d="M1200 1900 v-40 h40" stroke-linecap="round"/>
+    </g>
+
+    <!-- center emblem: humanoid silhouette with subtle gear/ circuit motif -->
+    <g transform="translate(800,700) scale(1)" opacity="0.9">
+      <!-- background shield -->
+      <ellipse cx="0" cy="0" rx="320" ry="380" fill="rgba(0,0,0,0.06)" stroke="url(#goldGrad)" stroke-width="2"/>
+      <!-- humanoid glyph (simple stylized minimal robot) -->
+      <g transform="translate(-0,-20)">
+        <circle cx="0" cy="-130" r="44" fill="#0b1116" stroke="url(#goldGrad)" stroke-width="2" opacity="0.95" />
+        <rect x="-100" y="-60" width="200" height="220" rx="28" ry="28" fill="rgba(255,255,255,0.02)" stroke="url(#goldGrad)" stroke-width="2" />
+        <rect x="-50" y="80" width="100" height="40" rx="10" ry="10" fill="url(#metalLine)"/>
+        <!-- circuit traces inside body -->
+        <path d="M-30 -20 h60" stroke="url(#metalLine)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M-40 10 h80" stroke="url(#metalLine)" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Title (foil gold) -->
+    <g transform="translate(800,430)">
+      <text text-anchor="middle" class="title">Physical AI</text>
+      <text text-anchor="middle" y="120" class="subtitle">The Autonomous Humanoid — A Student's Capstone Guide</text>
+      <text text-anchor="middle" y="220" class="author">By Sufiyan Rajput</text>
+    </g>
+
+    <!-- Subtle edge wear / vignette -->
+    <rect x="40" y="40" width="1440" height="2240" rx="18" ry="18" fill="url(#leatherGrad)" opacity="0.02"/>
+    <rect x="0" y="0" width="1600" height="2400" rx="0" ry="0" fill="none" stroke="rgba(0,0,0,0.06)"/>
+
+  </g>
+
+  <!-- small embossed emblem top-left (seal) -->
+  <g transform="translate(140,160) scale(1)" opacity="0.9">
+    <circle cx="0" cy="0" r="38" fill="rgba(0,0,0,0.05)" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M-16 0 h32" stroke="url(#metalLine)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+</svg>
